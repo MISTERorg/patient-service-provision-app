@@ -1,192 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="ee9597e5-7a31-45b3-a1f8-5b5c3fccbd28" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Chat.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Chat2.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Filter.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/chat.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/chatpage.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/home.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/home.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/pay.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/sendMessage.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/INSIDE/te.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/New Text Document.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/apache-openmeetings-5.1.0-src.zip" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/b_pwd.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/app-store.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/buy-1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/buy-2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/buy-3.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/cart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/category-1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/category-2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/category-3.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/exclusive.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/gallery-1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/gallery-2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/gallery-3.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/gallery-4.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/image1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-coca-cola.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-godrej.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-oppo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-paypal.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-philips.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo-white.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/menu.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/play-store.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-10.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-11.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-12.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-3.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-4.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-5.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-6.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-7.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-8.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/product-9.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/user-1.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/user-2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/assets/user-3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/cart.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/css/style.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/cart/js/index.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/add_user.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap-theme.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap-theme.css.map" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap-theme.min.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap.css.map" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/css/bootstrap.min.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/fonts/glyphicons-halflings-regular.eot" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/fonts/glyphicons-halflings-regular.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/fonts/glyphicons-halflings-regular.ttf" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/fonts/glyphicons-halflings-regular.woff" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/js/bootstrap.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/js/bootstrap.min.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/bootstrap/js/jquery.min.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/chat.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/chatpage.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/config.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/database/tutorial_db.sql" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/home.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/home.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/images (1).jpeg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/images.jpeg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/slide1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/slide2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/images/slide3.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/index.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/layouts/header.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/layouts/header2.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/login.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/logout.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/register.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/chat/sendMessage.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/home.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/home.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/CAM.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/DS.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/DT2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/FD.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo1 - Copy.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo2.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo3 - Copy.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H-logo4.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/H1-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/MC.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/MISTER-LOGO.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/MISTER-LOGO.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/OIP.jfif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/PP.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/SRC-LOGO.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/app-store.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/bbyk.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/c-checklist.jpg.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/cart.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/colorful-condoms_144627-21520.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/condom color.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/condom.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/condom1.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/cons.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/crystal_texture_icon_vector.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/drugs.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/facebook.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/favicon (2).ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/favicon (3).ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/first-aid-kit-white-table-full-set-emergency-medicine-medication-giving-first-aid-sick-injured-person-white-background_123211-687.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/google.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/hdp.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/histagram.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/hmp.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/hpp.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/images/IMG_0179.gif" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/images/LOGO.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/images/logo wtapp.psd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/inno.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/logo-oppo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/logo-paypal.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/logo-philips.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/lpic.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/lpic2.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/markus-winkler-QWns70CK1Us-unsplash.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/net.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/pay.JPG" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/pexels-photo-208512.jpeg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/play-store.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/preview.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/reg-logo.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/sign-tel.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/snap.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/twitter.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/vac.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/vacc.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/vaccination-1215279_960_720.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/various_3d_icons_mix_vector_graphics.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/whatapp.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/whatapp.psd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/whatappe.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/yed.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/image/youtube.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signupC/H-logo3.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signupC/map-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signupC/signup_C1.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signupC/signup_ci.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signupC/test.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/input/signup_f.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/images/layers-2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/images/layers.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/images/marker-icon-2x.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/images/marker-icon.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/images/marker-shadow.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet-src.esm.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet-src.esm.js.map" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet-src.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet-src.js.map" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet.js" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/map/leaflet.js.map" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/redirect.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/redirect2.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register/dbh.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register/login.inc.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register/recovery.inc.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register/signup.inc.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/register/signup.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/symptoms.php" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/symptoms/symptoms.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/symptoms/symptoms.php" beforeDir="false" />
+    <list default="true" id="ee9597e5-7a31-45b3-a1f8-5b5c3fccbd28" name="Changes" comment="first">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -194,7 +13,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="190" />
+    <option name="cachedIndexableFilesCount" value="27" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="Git.Settings">
@@ -205,12 +24,12 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "MISVOR-CODE"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;MISVOR-CODE&quot;
   }
-}]]></component>
+}</component>
   <component name="GitToolBoxStore">
     <option name="recentBranches">
       <RecentBranches>
@@ -236,39 +55,44 @@
       </RecentBranches>
     </option>
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/MISTERorg/patient-service-provision-app.git",
-    "accountId": "a91a18c6-53a3-4968-aa02-ed8de90e54bd"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/MISTERorg/patient-service-provision-app.git&quot;,
+    &quot;accountId&quot;: &quot;a91a18c6-53a3-4968-aa02-ed8de90e54bd&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3O5KU9ZtYxcBcDwuRH96YOScuJ7" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "rebuild",
-    "junie.onboarding.icon.badge.shown": "true",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;rebuild&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -284,10 +108,52 @@
       <option name="presentableId" value="Default" />
       <updated>1798428000590</updated>
       <workItem from="1798428001594" duration="280000" />
+      <workItem from="1798428300684" duration="1768000" />
+      <workItem from="1798443620455" duration="1128000" />
     </task>
+    <task id="LOCAL-00001" summary="first">
+      <option name="closed" value="true" />
+      <created>1798428357691</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1798428357691</updated>
+    </task>
+    <task id="LOCAL-00002" summary="first">
+      <option name="closed" value="true" />
+      <created>1798428374879</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1798428374879</updated>
+    </task>
+    <task id="LOCAL-00003" summary="first">
+      <option name="closed" value="true" />
+      <created>1798428419621</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1798428419621</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="first" />
+    <option name="LAST_COMMIT_MESSAGE" value="first" />
   </component>
 </project>

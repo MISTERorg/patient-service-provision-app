@@ -155,4 +155,4 @@ See `CONTRIBUTING.md`. Code is under the MIT licence. Confirm the rights to the 
 ## Public demo (Render)
 Push this folder to GitHub, then in Render choose New > Web Service, pick the repository, Docker, Free.
 `DEMO=1` (set in the Dockerfile) adds sample data and the logins `patient@demo.test` and `admin@demo.test` (password `demo1234`),
-disables password changes and hides symptom details. Set `DEMO=0` for any non-demo install.
+and disables password changes. Set `DEMO=0` for any non-demo install.
