@@ -2,3 +2,5 @@ data/app.db
 .env
 *.log
 *.zip
+
+.idea/
