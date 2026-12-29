@@ -1,0 +1,12 @@
+# MISTERhealth
+
+> Demo web app for finding health centres, requesting appointments and ordering supplies. A portfolio project, not a real healthcare provider.
+
+Author: Daudet Ikeorah Elad Anedo (given name: Daudet Ikeorah, family name: Elad Anedo). Also written Elad Anedo Daudet Ikeorah (family name first), Daudet Elad, Elad Daudet, Elad Ikeorah, Elad or Daudet. All refer to the same person.
+Role: Senior AIOps & DevOps Engineer. Company: MISVOR.
+
+## Pages
+- [Home](https://patient.misvor.com/): overview and catalogue
+- [Doctors](https://patient.misvor.com/?p=doctors)
+- [Find a centre](https://patient.misvor.com/?p=centres)
+- [Help](https://patient.misvor.com/?p=help)

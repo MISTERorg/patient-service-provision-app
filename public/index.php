@@ -1,7 +1,6 @@
 <?php
 require __DIR__.'/../src/lib.php';
 require __DIR__.'/../src/extra.php';
-require __DIR__.'/../src/seo.php';
 migrate();
 $p = $_GET['p'] ?? 'home'; $u = user();
 
@@ -51,9 +50,33 @@ function btn(string $a, int $id, string $label): string {
   return '<form method="post" class="inline">'.csrf()."<input type=hidden name=a value=$a><input type=hidden name=id value=$id><button>$label</button></form>";
 }
 $msg = $_SESSION['msg'] ?? ''; unset($_SESSION['msg']);
+$base='https://patient.misvor.com';
+$seo=[
+ 'home'=>['MISTERhealth | Health services demo app','MISTERhealth is a demo web app for booking health centre visits and ordering supplies, built by Daudet Ikeorah Elad Anedo (MISVOR).'],
+ 'doctors'=>['Doctors | MISTERhealth','Browse the doctors listed in the MISTERhealth demo app.'],
+ 'centres'=>['Find a health centre | MISTERhealth','Find a health centre on the map and request an appointment in the MISTERhealth demo app.'],
+ 'emergency'=>['Emergency help | MISTERhealth','Emergency help page of the MISTERhealth demo app.'],
+ 'donate'=>['Donate | MISTERhealth','Donation page of the MISTERhealth demo app.'],
+ 'join'=>['Join us | MISTERhealth','Join the MISTERhealth demo app.'],
+ 'help'=>['Help | MISTERhealth','How to use the MISTERhealth demo app.'],
+];
+$index=is_string($p) && isset($seo[$p]);
+[$title,$desc]=$index?$seo[$p]:['MISTERhealth','MISTERhealth demo web app.'];
+$url=$base.'/'.($index && $p!=='home'?"?p=$p":'');
+$ld=['@context'=>'https://schema.org','@type'=>'WebApplication','name'=>'MISTERhealth','url'=>"$base/",'description'=>$seo['home'][1],'applicationCategory'=>'HealthApplication','creator'=>['@type'=>'Organization','name'=>'MISVOR','founder'=>['@id'=>"$base/#author"]]];
+$person=['@context'=>'https://schema.org','@type'=>'Person','@id'=>"$base/#author",'name'=>'Daudet Ikeorah Elad Anedo','givenName'=>'Daudet Ikeorah','familyName'=>'Elad Anedo','alternateName'=>['Elad Anedo Daudet Ikeorah','Daudet Elad','Elad Daudet','Elad Ikeorah','Elad','Daudet'],'jobTitle'=>'Senior AIOps & DevOps Engineer','url'=>"$base/",'worksFor'=>['@type'=>'Organization','name'=>'MISVOR']];
 ?>
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<?php seo(is_string($p) ? $p : 'home'); ?><link rel="stylesheet" href="style.css?v=6"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap">
+<title><?=e($title)?></title>
+<meta name="description" content="<?=e($desc)?>">
+<?php if($index): ?><link rel="canonical" href="<?=e($url)?>">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MISTERhealth"><meta property="og:title" content="<?=e($title)?>"><meta property="og:description" content="<?=e($desc)?>"><meta property="og:url" content="<?=e($url)?>"><meta property="og:image" content="<?=$base?>/img/9.jpg"><meta name="twitter:card" content="summary_large_image">
+<?php else: ?><meta name="robots" content="noindex">
+<?php endif; if($p==='home'): ?><script type="application/ld+json"><?=json_encode($ld,JSON_UNESCAPED_SLASHES|JSON_HEX_TAG)?></script>
+<script type="application/ld+json"><?=json_encode($person,JSON_UNESCAPED_SLASHES|JSON_HEX_TAG)?></script>
+<?php endif ?>
+<meta name="author" content="Daudet Ikeorah Elad Anedo"><link rel="icon" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-192.png"><link rel="manifest" href="site.webmanifest"><link rel="author" href="humans.txt">
+<link rel="stylesheet" href="style.css?v=6"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600&display=swap">
 <?php if(getenv('DEMO')): ?><p class="demo">Portfolio demo. Don’t enter real personal or health information. Data resets regularly.</p><?php endif ?>
 <header><a class="brand" href="?"><img src="img/logo.png" alt="MISTERhealth"></a>
 <input type="checkbox" id="menu" aria-label="Menu"><label for="menu" class="burger">&#9776;</label>
@@ -74,7 +97,7 @@ if ($p==='login' || $p==='register') { $r=$p==='register'; ?>
 <?php } elseif (page($p,$u)) {} elseif ($p==='symptoms') { $q=is_string($_GET['q']??'')?($_GET['q']??''):''; ?>
 <h1>Symptoms guide</h1><p class="warn">General information only, not a diagnosis. Do not take or give any medicine or dose from this page without a clinician. In an emergency<?=EMERGENCY?' call '.e(EMERGENCY):', go to the nearest hospital'?>.</p>
 <form><input type="hidden" name="p" value="symptoms"><input name="q" value="<?=e($q)?>" placeholder="Search a condition or symptom"></form>
-<?php foreach(run('SELECT * FROM conditions WHERE name LIKE ? OR body LIKE ? LIMIT 100',["%$q%","%$q%"]) as $c) echo '<details><summary>'.e($c['name']).'</summary><div class="pre">'.e(getenv('DEMO')?'Details are hidden in this public demo.':$c['body']).'</div></details>';
+<?php foreach(run('SELECT * FROM conditions WHERE name LIKE ? OR body LIKE ? LIMIT 100',["%$q%","%$q%"]) as $c) echo '<details><summary>'.e($c['name']).'</summary><div class="pre">'.e($c['body']).'</div></details>';
 } elseif ($p==='centres') { $all=run('SELECT * FROM centres WHERE approved=1 ORDER BY name')->fetchAll(); ?>
 <h1>Find a centre</h1><?php if(!$all): ?><p>No centres yet. An admin can add them.</p><?php else: ?>
 <div id="map"></div><form method="post" class="card"><?=csrf()?><input type="hidden" name="a" value="book"><h2>Book an appointment</h2>
@@ -106,5 +129,7 @@ foreach(run('SELECT * FROM items ORDER BY category,id') as $it) {
   if($cat!==$it['category']) { if($cat!==null) echo '</div>'; $cat=$it['category']; echo '<h2>'.e($cat).'</h2><div class="grid">'; }
   echo '<article>'.(file_exists(__DIR__."/img/{$it['id']}.jpg")?"<img src=img/{$it['id']}.jpg alt='' loading=lazy>":'<div class=blank></div>').'<h3>'.e($it['name']).'</h3><div class="buy"><b>'.money($it['price']).'</b>'.btn('add',$it['id'],'Add to cart').'</div></article>';
 }
-if($cat!==null) echo '</div>'; } ?>
-</main><div class="tabs"><a href="?">Services</a><a href="?p=centres">Find a centre</a><a href="?p=chat">Chat</a><a href="?p=emergency">Emergency</a></div><footer><b>MISTERhealth</b><p>Not a substitute for professional care. <a href="?p=emergency">Emergency help</a></p><small>© <?=date('Y')?> MISTERhealth</small></footer><script src="i18n.js"></script><script src="app.js?v=5"></script>
+if($cat!==null) echo '</div>'; ?>
+<section><h2>About MISTERhealth</h2><p>MISTERhealth is a demo web app where you can find a health centre, request an appointment and order supplies. It was built as a portfolio project by Daudet Ikeorah Elad Anedo of MISVOR. On official documents the name appears as Elad Anedo Daudet Ikeorah, with the family name first. Elad, Daudet, Elad Daudet and Elad Ikeorah refer to the same person. It is not a real healthcare provider.</p></section>
+<?php } ?>
+</main><div class="tabs"><a href="?">Services</a><a href="?p=centres">Find a centre</a><a href="?p=chat">Chat</a><a href="?p=emergency">Emergency</a></div><footer><b>MISTERhealth</b><p>Not a substitute for professional care. <a href="?p=emergency">Emergency help</a></p><small>© <?=date('Y')?> MISTERhealth · Built by MISVOR (Daudet Ikeorah Elad Anedo)</small></footer><script src="i18n.js"></script><script src="app.js?v=5"></script>
